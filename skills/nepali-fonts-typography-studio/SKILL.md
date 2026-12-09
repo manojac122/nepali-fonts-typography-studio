@@ -1,31 +1,44 @@
 ---
 name: nepali-fonts-typography-studio
-description: Master Nepali (Devanagari) and bilingual Nepali-English typography, font pairing, video title design, YouTube thumbnail lettering, cinema poster titles, broadcast lower thirds, and kinetic subtitle systems. Bundled with 1,000 concrete presets (NPF-001 to NPF-500 and NPT-001 to NPT-500) engineered for matra-safe rendering across Premiere Pro, After Effects, CapCut, DaVinci Resolve, Photoshop, Figma, and Web.
+description: Create and review Nepali (Devanagari) and Nepali-English typography for YouTube thumbnails, video titles, motion graphics, subtitles, lower thirds, posters, social graphics, and editorial layouts. Use the bundled NPF and NPT reference recipes where relevant, while checking actual font script coverage and rendering in the target application.
 ---
 
-# Nepali Fonts & Devanagari Typography Studio (1,000 Presets)
+# Nepali Fonts & Typography Studio
 
-A specialized creative production skill engineered specifically for **Nepali (देवनागरी / Devanagari)** and **bilingual Nepali + English** visual design, video editing, motion graphics, thumbnails, wedding/event branding, and broadcast graphics. Bundled with **1,000 distinct presets** across two complete reference libraries:
+Use this skill to plan practical Nepali and Nepali-English typography. Treat the bundled presets as starting points to adapt to the user's exact text, platform, aspect ratio, visual tone, and target software.
 
-- `references/01-nepali-fonts-pairings-500.md`: 500 curated Nepali font selections, Devanagari + Latin bilingual pairings, weight hierarchies, and optical kerning recipes (`NPF-001` to `NPF-500`).
-- `references/02-nepali-typography-styles-500.md`: 500 Nepali kinetic captions, 3D metallic/gold title effects, Shirorekha (top-bar) architectural treatments, news lower thirds, wedding layouts, and matra-safe scaling systems (`NPT-001` to `NPT-500`).
+## Reference libraries
 
-## Critical Devanagari Engineering Rules (Always Enforce)
+- `references/01-nepali-fonts-pairings-500.md`: NPF-001 to NPF-500 — font-pairing and layout recipes.
+- `references/02-nepali-typography-styles-500.md`: NPT-001 to NPT-500 — typography and visual-treatment recipes.
 
-1. **Matra & Conjunct Safe Line-Height (`1.42` – `1.55`):** Never use tight English `0.95–1.1` line-heights on Devanagari text. Always set `line-height: 1.45` (minimum `1.40`) plus `6px–10px` top/bottom box padding so upper vowel marks (`ि ी े ै ो ौ ं ँ`) and lower modifiers (`ु ू ृ ्` and half-consonant conjuncts like `क्ष त्र ज्ञ श्र द्व`) never clip.
-2. **Zero Positive Letter-Spacing on Connected Shirorekha:** Never add positive `letter-spacing` (`tracking`) to standard connected Devanagari words, as it breaks the continuous horizontal top-bar (*Shirorekha* / शिरोरेखा). Keep tracking at `0em` (`0px`) unless intentionally designing a separated modern display look.
-3. **Unicode HarfBuzz Shaping Engine:** Always instruct Adobe Premiere Pro / After Effects (`Preferences > Type > South Asian and Middle Eastern`), Photoshop (`World-Ready Layout`), DaVinci Resolve (`Text+`), CapCut, and Figma to use Unicode Devanagari shaping (`Noto`, `Mukta`, `Khand`, `Rozha One`, `Yatra One`, `Kalam`, `Hind`, `Eczar`) rather than broken legacy Preeti/Kantipur ANSI encodings.
-4. **Bilingual Nepali + English Optical Balance:** When pairing Nepali and English on the same line, scale the English font to `88%–92%` of the Devanagari font size so Latin cap-height aligns cleanly with the Devanagari Shirorekha roofline.
-5. **High-Contrast Video Readability:** For Reels, Shorts, TikTok, and YouTube thumbnails, place Nepali text inside the `9:16` central safe zone (`Y: 22%–72%`) with either a `4px` `#000000` outer stroke + soft drop shadow (`0 6px 18px rgba(0,0,0,0.85)`) or a high-contrast backdrop pill (`rgba(9, 9, 11, 0.80)`).
+Read the relevant reference entries before recommending a preset. Do not claim a preset has been tested unless a real test has been performed.
 
-## Font Availability, Script Coverage, and Licensing
+## Workflow
 
-- This skill package contains typography instructions and preset recipes; it does **not** bundle `.ttf` or `.otf` font binaries.
-- A font name in a preset is a recommendation, not proof that the current family release supports Nepali/Devanagari. Verify glyph coverage for the actual text, including conjuncts and vowel signs, before production.
-- Latin display families listed as companion fonts are for the English line unless Devanagari coverage has been independently confirmed. Do not apply a Latin-only family to Nepali text.
-- Obtain fonts from their official upstream sources. Check the exact release's licence and preserve required notices before redistributing any font files.
-- See `docs/FONT-SOURCES.md` in the repository for source links and a licensing checklist, and `docs/INSTALLATION.md` for installation and proofing guidance.
+1. Preserve the user's supplied Nepali wording exactly unless they ask for proofreading or rewriting.
+2. Identify the output: thumbnail, title card, subtitle, lower third, poster, social graphic, print layout, or another format.
+3. Confirm or infer the aspect ratio and target application. If a critical requirement is missing, ask one concise question.
+4. Select a relevant NPF/NPT recipe and explain any adaptation. Do not force a preset when it does not fit the brief.
+5. Recommend fonts only after distinguishing Devanagari text from the English companion text.
+6. Provide concrete hierarchy, sizes, alignment, spacing, contrast, safe margins, and export checks appropriate to the output.
+7. Include a proofing reminder for real Nepali text and the final export.
 
-## Preset Quality and Rendering Disclaimer
+## Devanagari typography safeguards
 
-The 1,000 entries are authored design recipes and starting points, not 1,000 independently benchmarked or software-tested renderings. Do not claim that a preset has been tested in an application unless that test has actually been performed. Rendering depends on the installed font version, shaping engine, application, operating system, and export pipeline. Always proofread Nepali conjuncts, vowel signs, reph, half-forms, line wrapping, and final exports in the target application.
+- **Verify script coverage.** A font's name in a preset does not prove that it supports Nepali. Check the exact font release and required glyphs before assigning it to Devanagari text.
+- **Keep connected letterforms intact.** Avoid arbitrary positive tracking across ordinary Devanagari words where it can disrupt the Shirorekha and word cohesion. Use tracking only when the chosen typeface and display treatment support it.
+- **Allow vertical clearance.** Set line height and text-box padding based on the actual font metrics and text. Check upper vowel signs, lower marks, reph, half-forms, and conjuncts for clipping; do not treat one numeric line-height as universal across every font and application.
+- **Use Unicode text.** Prefer Unicode Nepali text and applications with working Devanagari shaping. Do not silently convert the user's text to legacy ANSI/Preeti-style encodings.
+- **Balance bilingual lines optically.** Set English size by visual cap-height and Devanagari proportions rather than applying one fixed percentage in every design.
+- **Protect readability.** For video and mobile graphics, check contrast, safe zones, subtitle size, and viewing at the intended display size.
+
+## Font licensing and availability
+
+This skill contains design instructions and preset text, not font binaries. Obtain fonts from official upstream sources. Check the exact licence before downloading, embedding, modifying, or redistributing font files. Latin-only companion families must not be used for Nepali text unless their Devanagari coverage is verified. See `docs/FONT-SOURCES.md` and `docs/INSTALLATION.md` in the repository.
+
+## Quality and honesty
+
+The NPF and NPT entries are authored design recipes, not independent tests or guarantees of rendering quality. Rendering varies with font version, shaping engine, application, operating system, and export pipeline. Never claim that a font supports all Nepali glyphs or that a preset was validated in Premiere Pro, After Effects, CapCut, DaVinci Resolve, Photoshop, Figma, or a browser unless that specific test has actually been completed.
+
+Before final delivery, proofread the exact Nepali text and inspect conjuncts, vowel signs, reph, anusvara, chandrabindu, line breaks, clipping, and the exported output.
